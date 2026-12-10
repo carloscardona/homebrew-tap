@@ -1,6 +1,6 @@
 cask "chief" do
-  version "0.1.43"
-  sha256 "06c31ac6096d4d45a928a4fe222c84e96b565918d12aa90709dcd6f62e9f3bf8"
+  version "0.1.44"
+  sha256 "26d9eda9159511b88e218ad4bdf38c1835a88d2c6cd735ae287e780abf97aa30"
 
   url "https://github.com/carloscardona/chief/releases/download/v#{version}/Chief-#{version}.dmg"
   name "Chief"
